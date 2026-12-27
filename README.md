@@ -25,7 +25,7 @@ Terraform atom that attaches a single AWS managed (or customer-managed) IAM poli
 
 ```hcl
 module "attach_readonly" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-iam-role-policy-attachment-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-iam-role-policy-attachment-aws.git?ref=v1.1.0"
 
   namespace = "eg"
   stage     = "prod"
